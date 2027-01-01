@@ -1,0 +1,306 @@
+{
+  "task1_core_q4_batteries": {
+    "supplier_overall": [
+      {
+        "supplier": "Kyron",
+        "packs": 1638,
+        "n_lots": 12,
+        "avg_current_soh": 63.7474358974359,
+        "avg_soh_loss": 35.457692307692305,
+        "retired_packs": 1438,
+        "retired_pct": 87.78998778998779,
+        "total_cost_cr": 6.1478633,
+        "retired_cost_cr": 4.7897018
+      },
+      {
+        "supplier": "Cellora",
+        "packs": 3555,
+        "n_lots": 27,
+        "avg_current_soh": 80.92902953586498,
+        "avg_soh_loss": 18.254739803094232,
+        "retired_packs": 0,
+        "retired_pct": 0.0,
+        "total_cost_cr": 13.2407425,
+        "retired_cost_cr": 0.0
+      },
+      {
+        "supplier": "Amptek",
+        "packs": 1307,
+        "n_lots": 16,
+        "avg_current_soh": 81.00520275439939,
+        "avg_soh_loss": 18.18921193573068,
+        "retired_packs": 0,
+        "retired_pct": 0.0,
+        "total_cost_cr": 4.930542,
+        "retired_cost_cr": 0.0
+      }
+    ],
+    "supplier_by_pack_type": [
+      {
+        "pack_type": "2W_2.1kWh",
+        "supplier": "Kyron",
+        "lot_group": "Kyron (KY-2407/08/09)",
+        "packs": 1385,
+        "n_lots": 3,
+        "avg_initial_soh": 99.19747292418772,
+        "avg_current_soh": 60.53227436823104,
+        "avg_soh_loss": 38.66519855595668,
+        "median_soh_loss": 38.60000000000001,
+        "retired_packs": 1385,
+        "retired_pct": 100.0,
+        "total_cost_cr": 4.4294633,
+        "retired_cost_cr": 4.4294633
+      },
+      {
+        "pack_type": "2W_2.1kWh",
+        "supplier": "Amptek",
+        "lot_group": "Amptek (Normal)",
+        "packs": 1098,
+        "n_lots": 16,
+        "avg_initial_soh": 99.1924408014572,
+        "avg_current_soh": 79.95664845173042,
+        "avg_soh_loss": 19.235792349726776,
+        "median_soh_loss": 19.200000000000003,
+        "retired_packs": 0,
+        "retired_pct": 0.0,
+        "total_cost_cr": 3.5130568,
+        "retired_cost_cr": 0.0
+      },
+      {
+        "pack_type": "2W_2.1kWh",
+        "supplier": "Cellora",
+        "lot_group": "Cellora (Normal)",
+        "packs": 3035,
+        "n_lots": 27,
+        "avg_initial_soh": 99.18148270181219,
+        "avg_current_soh": 79.97067545304778,
+        "avg_soh_loss": 19.210807248764414,
+        "median_soh_loss": 19.200000000000003,
+        "retired_packs": 0,
+        "retired_pct": 0.0,
+        "total_cost_cr": 9.7069582,
+        "retired_cost_cr": 0.0
+      },
+      {
+        "pack_type": "3W_4.8kWh",
+        "supplier": "Kyron",
+        "lot_group": "Kyron (KY-2407/08/09)",
+        "packs": 76,
+        "n_lots": 3,
+        "avg_initial_soh": 99.20921052631579,
+        "avg_current_soh": 69.21710526315789,
+        "avg_soh_loss": 29.992105263157896,
+        "median_soh_loss": 30.099999999999994,
+        "retired_packs": 53,
+        "retired_pct": 69.73684210526315,
+        "total_cost_cr": 0.5186073,
+        "retired_cost_cr": 0.3602385
+      },
+      {
+        "pack_type": "3W_4.8kWh",
+        "supplier": "Kyron",
+        "lot_group": "Kyron (Normal)",
+        "packs": 177,
+        "n_lots": 9,
+        "avg_initial_soh": 99.26327683615818,
+        "avg_current_soh": 86.55706214689266,
+        "avg_soh_loss": 12.706214689265536,
+        "median_soh_loss": 12.700000000000003,
+        "retired_packs": 0,
+        "retired_pct": 0.0,
+        "total_cost_cr": 1.1997927,
+        "retired_cost_cr": 0.0
+      },
+      {
+        "pack_type": "3W_4.8kWh",
+        "supplier": "Amptek",
+        "lot_group": "Amptek (Normal)",
+        "packs": 209,
+        "n_lots": 16,
+        "avg_initial_soh": 99.20478468899522,
+        "avg_current_soh": 86.51387559808613,
+        "avg_soh_loss": 12.690909090909091,
+        "median_soh_loss": 12.699999999999989,
+        "retired_packs": 0,
+        "retired_pct": 0.0,
+        "total_cost_cr": 1.4174852,
+        "retired_cost_cr": 0.0
+      },
+      {
+        "pack_type": "3W_4.8kWh",
+        "supplier": "Cellora",
+        "lot_group": "Cellora (Normal)",
+        "packs": 520,
+        "n_lots": 27,
+        "avg_initial_soh": 99.19711538461539,
+        "avg_current_soh": 86.5225,
+        "avg_soh_loss": 12.674615384615384,
+        "median_soh_loss": 12.699999999999989,
+        "retired_packs": 0,
+        "retired_pct": 0.0,
+        "total_cost_cr": 3.5337843,
+        "retired_cost_cr": 0.0
+      }
+    ],
+    "defective_lots": [
+      "KY-2407",
+      "KY-2408",
+      "KY-2409"
+    ],
+    "defective_lot_total_packs": 1461,
+    "defective_lot_retired_packs": 1438,
+    "fleet_total_retired_packs": 1438,
+    "defective_lot_cost_cr": 4.95,
+    "defective_lot_retired_cost_cr": 4.79,
+    "bms_firmware_check_defective_lots": {
+      "BMS-4.0": {
+        "packs": 462,
+        "avg_soh_loss": 38.1517316017316
+      },
+      "BMS-4.1": {
+        "packs": 534,
+        "avg_soh_loss": 38.253370786516854
+      },
+      "BMS-4.2": {
+        "packs": 465,
+        "avg_soh_loss": 38.23075268817204
+      }
+    },
+    "degradation_sep24_jun25_2w": {
+      "kyron_bad_pp": 35.1,
+      "cellora_pp": 10.97,
+      "amptek_pp": 11.0,
+      "speed_multiplier_vs_normal": 3.19,
+      "kyron_sep24_soh": 98.26,
+      "kyron_jun25_soh": 63.16,
+      "normal_jun25_soh": 80.78
+    },
+    "range_regression": {
+      "2W": {
+        "n_swaps": 3200528,
+        "pearson_r_soh_in": 0.707,
+        "pearson_r_soh_out": 0.6238,
+        "r_squared": 0.4999,
+        "slope_km_per_1pp_soh": 0.9458,
+        "km_lost_per_10pp_soh": 9.46,
+        "intercept": -24.79,
+        "p_value": 0.0
+      },
+      "3W": {
+        "n_swaps": 370746,
+        "pearson_r_soh_in": 0.506,
+        "pearson_r_soh_out": 0.3752,
+        "r_squared": 0.256,
+        "slope_km_per_1pp_soh": 1.214,
+        "km_lost_per_10pp_soh": 12.14,
+        "intercept": -22.47,
+        "p_value": 0.0
+      }
+    },
+    "range_by_lot_2w": [
+      {
+        "lot_group": "Amptek (Normal)",
+        "swaps": 662695,
+        "mean_soh": 89.72310323753763,
+        "mean_km": 60.872532311244235,
+        "median_km": 60.6,
+        "pct_lt45": 3.9707557775447224,
+        "pct_lt55": 27.592029515840622
+      },
+      {
+        "lot_group": "Cellora (Normal)",
+        "swaps": 1831695,
+        "mean_soh": 89.71623654593151,
+        "mean_km": 60.86853346217575,
+        "median_km": 60.6,
+        "pct_lt45": 3.9415404857249703,
+        "pct_lt55": 27.630309631243193
+      },
+      {
+        "lot_group": "Kyron (KY-2407/08/09)",
+        "swaps": 706138,
+        "mean_soh": 80.65190005353061,
+        "mean_km": 48.63425378608714,
+        "median_km": 48.2,
+        "pct_lt45": 37.636977474657925,
+        "pct_lt55": 73.75484678632222
+      }
+    ]
+  },
+  "task2_optional_tickets": {
+    "total_tickets": 44000,
+    "unique_comments": 89,
+    "language_counts": {
+      "Hinglish": 24817,
+      "English": 19183
+    },
+    "language_pct": {
+      "Hinglish": 56.4,
+      "English": 43.6
+    },
+    "typo_count": 4512,
+    "typo_pct": 10.25,
+    "specific_categories_rows": 34516,
+    "specific_categories_exact_match": 34516,
+    "specific_categories_accuracy_pct": 100.0,
+    "other_count": 9484,
+    "other_pct": 21.55,
+    "other_all_vague_vehicle_pct": 100.0,
+    "bike_blame_in_low_range_count": 1365,
+    "bike_blame_pct_of_low_range": 20.57,
+    "bike_blame_leaked_outliers": {
+      "scooter dying at -10 km, bike problem?": 1,
+      "scooter dying at 105 km, bike problem?": 1
+    },
+    "kyron_2w_same_window_rates_per_10k_swaps": [
+      {
+        "category": "other",
+        "tickets_normal_2w": 3616,
+        "tickets_kyron_bad_2w": 2162,
+        "rate_per10k_normal_2w": 22.53,
+        "rate_per10k_kyron_bad_2w": 30.49,
+        "ratio_kyron_vs_normal": 1.35
+      },
+      {
+        "category": "no_battery_available",
+        "tickets_normal_2w": 2878,
+        "tickets_kyron_bad_2w": 1603,
+        "rate_per10k_normal_2w": 17.93,
+        "rate_per10k_kyron_bad_2w": 22.61,
+        "ratio_kyron_vs_normal": 1.26
+      },
+      {
+        "category": "low_range",
+        "tickets_normal_2w": 2547,
+        "tickets_kyron_bad_2w": 1552,
+        "rate_per10k_normal_2w": 15.87,
+        "rate_per10k_kyron_bad_2w": 21.89,
+        "ratio_kyron_vs_normal": 1.38
+      },
+      {
+        "category": "app_issue",
+        "tickets_normal_2w": 2178,
+        "tickets_kyron_bad_2w": 1306,
+        "rate_per10k_normal_2w": 13.57,
+        "rate_per10k_kyron_bad_2w": 18.42,
+        "ratio_kyron_vs_normal": 1.36
+      },
+      {
+        "category": "long_queue",
+        "tickets_normal_2w": 1482,
+        "tickets_kyron_bad_2w": 845,
+        "rate_per10k_normal_2w": 9.23,
+        "rate_per10k_kyron_bad_2w": 11.92,
+        "ratio_kyron_vs_normal": 1.29
+      },
+      {
+        "category": "billing_dispute",
+        "tickets_normal_2w": 1070,
+        "tickets_kyron_bad_2w": 260,
+        "rate_per10k_normal_2w": 6.67,
+        "rate_per10k_kyron_bad_2w": 3.67,
+        "ratio_kyron_vs_normal": 0.55
+      }
+    ]
+  }
+}

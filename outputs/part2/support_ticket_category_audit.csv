@@ -1,0 +1,8 @@
+category,app_issue,billing_dispute,long_queue,low_range,no_battery_available,vague_vehicle_weak,All
+app_issue,5787,0,0,0,0,0,5787
+billing_dispute,0,4715,0,0,0,0,4715
+long_queue,0,0,5731,0,0,0,5731
+low_range,0,0,0,6636,0,0,6636
+no_battery_available,0,0,0,0,11647,0,11647
+other,0,0,0,0,0,9484,9484
+All,5787,4715,5731,6636,11647,9484,44000
