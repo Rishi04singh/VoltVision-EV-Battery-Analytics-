@@ -1,0 +1,61 @@
+{
+  "steps": [
+    {
+      "table": "stations",
+      "issue": "Internal test stations (STN-TST*)",
+      "action": "Flagged with is_test_station=True (excluded from network KPIs by default)",
+      "count_affected": 2
+    },
+    {
+      "table": "riders",
+      "issue": "Inconsistent home_city spellings",
+      "action": "Mapped 21 raw strings -> 6 canonical cities",
+      "count_affected": 585
+    },
+    {
+      "table": "support_tickets",
+      "issue": "MNAR csat_score & unverified agent category",
+      "action": "Preserved NaN values (no imputation); added csat_missing flag",
+      "count_affected": 28871
+    },
+    {
+      "table": "station_hourly_status",
+      "issue": "Partial/missing telemetry rows (do NOT fill with 0)",
+      "action": "Preserved NaN values; added telemetry_is_complete flag & is_test_station flag",
+      "count_affected": 46371
+    },
+    {
+      "table": "swap_events",
+      "issue": "Internal test station events (STN-TST-01, STN-TST-02)",
+      "action": "Flagged with is_test_station=True (excluded from KPIs)",
+      "count_affected": 62031
+    },
+    {
+      "table": "swap_events",
+      "issue": "Firmware v3.2.0 timezone shift (-5h30m, 2025-03-10 to 2025-04-14)",
+      "action": "Added +5h30m to event_ts; flagged is_fw_tz_corrected=True",
+      "count_affected": 139490
+    },
+    {
+      "table": "swap_events",
+      "issue": "Near-duplicate offline_batch sync retries (<=180s, same rider & station)",
+      "action": "Flagged with is_near_dup_offline=True (excluded from KPIs)",
+      "count_affected": 987
+    },
+    {
+      "table": "swap_events",
+      "issue": "km_since_last_swap outliers (<0 or >250 km)",
+      "action": "Set to NaN in km_clean; flagged km_is_outlier=True",
+      "count_affected": 15526
+    },
+    {
+      "table": "swap_events",
+      "issue": "Sensor calibration drift (>100% SoC/SoH)",
+      "action": "Clipped to 100.0% in *_clean columns",
+      "count_affected": 9853
+    }
+  ],
+  "swap_events_raw_rows": 3877013,
+  "swap_events_clean_rows_excl_test_and_dups": 3813995,
+  "elapsed_seconds": 56.2
+}

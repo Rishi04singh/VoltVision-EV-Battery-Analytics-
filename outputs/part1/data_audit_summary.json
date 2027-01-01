@@ -1,0 +1,116 @@
+{
+  "fleet_partners.csv": {
+    "rows": 12,
+    "cols": 12,
+    "missing_pct": {
+      "amendment_date": 91.67,
+      "discount_pct_after_amendment": 91.67
+    }
+  },
+  "stations.csv": {
+    "rows": 152,
+    "cols": 22,
+    "missing_pct": {
+      "decommissioned_date": 99.34,
+      "competitor_within_1_5km_since": 93.42
+    }
+  },
+  "city_daily_context.csv": {
+    "rows": 3282,
+    "cols": 12,
+    "missing_pct": {
+      "festival_or_event": 96.65
+    }
+  },
+  "batteries.csv": {
+    "rows": 6500,
+    "cols": 13,
+    "missing_pct": {
+      "retired_date": 77.88,
+      "retirement_reason": 77.88
+    }
+  },
+  "riders.csv": {
+    "rows": 20000,
+    "cols": 12,
+    "missing_pct": {
+      "partner_id": 38.14,
+      "declared_shift": 18.31,
+      "age_band": 7.74
+    }
+  },
+  "support_tickets.csv": {
+    "rows": 44000,
+    "cols": 12,
+    "missing_pct": {
+      "station_id": 5.06,
+      "battery_id": 30.08,
+      "resolution_hours": 13.89,
+      "csat_score": 65.62
+    }
+  },
+  "riders_home_city_raw": {
+    "Bengaluru": 4175,
+    "Delhi NCR": 3783,
+    "Hyderabad": 3396,
+    "Pune": 2843,
+    "Mumbai": 2772,
+    "Jaipur": 2446,
+    "Bombay": 53,
+    "BLR": 53,
+    "bengaluru ": 50,
+    "MUM": 49,
+    "pune": 43,
+    "PUN": 43,
+    "New Delhi": 42,
+    "JAI": 41,
+    "Gurgaon": 36,
+    "Bangalore": 32,
+    "HYD": 31,
+    "Hyd": 31,
+    "jaipur": 29,
+    "hyderabad": 27,
+    "Delhi": 25
+  },
+  "test_stations": [
+    "STN-TST-01",
+    "STN-TST-02"
+  ],
+  "tickets_csat_missing_pct": 65.62,
+  "tickets_median_res_with_csat": 12.3,
+  "tickets_median_res_without_csat": 13.9,
+  "station_hourly_status.csv": {
+    "rows": 1487712,
+    "cols": 14,
+    "missing_pct": {
+      "charged_2w_avg": 0.63,
+      "charged_2w_min": 0.63,
+      "charged_3w_min": 55.24,
+      "packs_charging": 0.63,
+      "packs_quarantined": 0.63,
+      "ambient_temp_c": 0.63,
+      "cabinet_temp_c": 0.63,
+      "avg_charge_minutes": 0.63,
+      "grid_kwh": 0.63
+    },
+    "telemetry_status": {
+      "ok": 1441341,
+      "partial": 36987,
+      "missing": 9384
+    },
+    "test_station_rows": 26256
+  },
+  "swap_events.csv": {
+    "rows": 3877013,
+    "cols": 22,
+    "test_station_rows": 62031,
+    "fw_v320_window_rows": 139490,
+    "offline_batch_rows": 591114,
+    "near_dup_180s": 0,
+    "near_dup_600s": 0,
+    "km_negative": 7814,
+    "km_gt_250": 7712,
+    "soc_in_gt_100": 0,
+    "soc_out_gt_100": 3698
+  }
+}

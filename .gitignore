@@ -1,0 +1,15 @@
+# Raw dataset files (exceed GitHub 100 MB limit; download from hackathon Drive link)
+/*.csv
+/*.csv.gz
+
+# Generated cleaned Parquet cache (recreate via src/02_clean_and_prepare.py)
+data_clean/
+
+# Python / Jupyter artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+Thumbs.db

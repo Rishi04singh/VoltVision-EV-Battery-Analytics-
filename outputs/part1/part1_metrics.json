@@ -1,0 +1,29 @@
+{
+  "total_raw_events": 3877013,
+  "total_active_events": 3813995,
+  "excluded_test_station_events": 62031,
+  "excluded_near_dup_offline_events": 987,
+  "total_completed_swaps": 3585756,
+  "overall_completion_rate_pct": 94.02,
+  "overall_failure_rate_pct": 5.98,
+  "total_revenue_cr": 22.91,
+  "jan_2024": {
+    "completed_swaps": 103488,
+    "revenue_cr": 0.62,
+    "failure_rate_pct": 4.41,
+    "avg_margin_inr": 21.77,
+    "active_stations": 90
+  },
+  "jun_2025": {
+    "completed_swaps": 303088,
+    "revenue_cr": 1.97,
+    "failure_rate_pct": 8.6,
+    "avg_margin_inr": 31.91,
+    "active_stations": 149
+  },
+  "growth_swaps_pct": 192.9,
+  "growth_revenue_pct": 217.6,
+  "change_failure_rate_pp": 4.19,
+  "change_margin_per_swap_inr": 10.14,
+  "change_margin_per_swap_pct": 46.6
+}
