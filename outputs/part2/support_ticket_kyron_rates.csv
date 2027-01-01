@@ -1,0 +1,7 @@
+category,tickets_normal_2w,tickets_kyron_bad_2w,rate_per10k_normal_2w,rate_per10k_kyron_bad_2w,ratio_kyron_vs_normal
+other,3616,2162,22.53,30.49,1.35
+no_battery_available,2878,1603,17.93,22.61,1.26
+low_range,2547,1552,15.87,21.89,1.38
+app_issue,2178,1306,13.57,18.42,1.36
+long_queue,1482,845,9.23,11.92,1.29
+billing_dispute,1070,260,6.67,3.67,0.55

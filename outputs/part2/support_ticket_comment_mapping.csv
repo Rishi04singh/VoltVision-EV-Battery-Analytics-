@@ -1,0 +1,90 @@
+category,comment_intent,language,has_typo,rider_comment,ticket_count
+app_issue,app_issue,Hinglish,False,app crash ho gaya swap ke time,1935
+app_issue,app_issue,English,False,unable to scan QR code at station,1536
+app_issue,app_issue,English,False,app not showing nearby stations,1534
+app_issue,app_issue,English,True,unable to scan QR code at staion,404
+app_issue,app_issue,English,True,app not showing nearby staions,378
+billing_dispute,billing_dispute,Hinglish,False,amount galat kata hai is baar,1579
+billing_dispute,billing_dispute,English,False,charged extra amount than usual,1577
+billing_dispute,billing_dispute,Hinglish,False,surcharge laga diya bina bataye,1559
+long_queue,long_queue,Hinglish,False,queue itna lamba tha ki late ho gaya delivery mein,1916
+long_queue,long_queue,Hinglish,False,bahut lambi line thi swap ke liye,1899
+long_queue,long_queue,English,False,waited 20 min in queue at station,1523
+long_queue,long_queue,English,True,waited 20 min in queue at staion,393
+low_range,low_range,English,False,vehicle not giving proper range since morning,1126
+low_range,low_range,Hinglish,False,"battery discharge fast ho raha hai, gaadi mein dikkat lagti hai",1068
+low_range,low_range,Hinglish,False,kal se range kam ho gaya hai battery ka,1024
+low_range,low_range,Hinglish,False,range bohot kam mil raha hai aaj,1006
+low_range,low_range,Hinglish,True,"battry discharge fast ho raha hai, gaadi mein dikkat lagti hai",280
+low_range,low_range,Hinglish,True,rnage bohot kam mil raha hai aaj,274
+low_range,low_range,English,True,vehicle not giving proper rnage since morning,253
+low_range,low_range,Hinglish,True,kal se rnage kam ho gaya hai battry ka,240
+low_range,low_range,English,False,"scooter dying at 55 km, bike problem?",94
+low_range,low_range,English,False,"scooter dying at 56 km, bike problem?",94
+low_range,low_range,English,False,"scooter dying at 54 km, bike problem?",91
+low_range,low_range,English,False,"scooter dying at 59 km, bike problem?",89
+low_range,low_range,English,False,"scooter dying at 58 km, bike problem?",88
+low_range,low_range,English,False,"scooter dying at 57 km, bike problem?",83
+low_range,low_range,English,False,"scooter dying at 51 km, bike problem?",70
+low_range,low_range,English,False,"scooter dying at 50 km, bike problem?",68
+low_range,low_range,English,False,"scooter dying at 53 km, bike problem?",67
+low_range,low_range,English,False,"scooter dying at 52 km, bike problem?",65
+low_range,low_range,English,False,"scooter dying at 48 km, bike problem?",51
+low_range,low_range,English,False,"scooter dying at 47 km, bike problem?",47
+low_range,low_range,English,False,"scooter dying at 46 km, bike problem?",46
+low_range,low_range,English,False,"scooter dying at 49 km, bike problem?",45
+low_range,low_range,English,False,"scooter dying at 44 km, bike problem?",44
+low_range,low_range,English,False,"scooter dying at 45 km, bike problem?",42
+low_range,low_range,English,False,"scooter dying at 42 km, bike problem?",27
+low_range,low_range,English,False,"scooter dying at 43 km, bike problem?",26
+low_range,low_range,English,False,"scooter dying at 41 km, bike problem?",25
+low_range,low_range,English,False,"scooter dying at 40 km, bike problem?",24
+low_range,low_range,English,False,"scooter dying at 38 km, bike problem?",21
+low_range,low_range,English,False,"scooter dying at 39 km, bike problem?",21
+low_range,low_range,English,False,"scooter dying at 35 km, bike problem?",17
+low_range,low_range,English,False,"scooter dying at 37 km, bike problem?",17
+low_range,low_range,English,False,"scooter dying at 34 km, bike problem?",14
+low_range,low_range,English,False,"scooter dying at 36 km, bike problem?",12
+low_range,low_range,English,False,"scooter dying at 33 km, bike problem?",9
+low_range,low_range,English,False,"scooter dying at 60 km, bike problem?",6
+low_range,low_range,English,False,"scooter dying at 32 km, bike problem?",5
+low_range,low_range,English,False,"scooter dying at 30 km, bike problem?",4
+low_range,low_range,English,False,"scooter dying at 26 km, bike problem?",3
+low_range,low_range,English,False,"scooter dying at 31 km, bike problem?",3
+low_range,low_range,English,False,"scooter dying at 62 km, bike problem?",3
+low_range,low_range,English,False,"scooter dying at 64 km, bike problem?",3
+low_range,low_range,English,False,"scooter dying at 66 km, bike problem?",3
+low_range,low_range,English,False,"scooter dying at 70 km, bike problem?",3
+low_range,low_range,English,False,"scooter dying at 82 km, bike problem?",3
+low_range,low_range,English,False,"scooter dying at 84 km, bike problem?",3
+low_range,low_range,English,False,"scooter dying at 61 km, bike problem?",2
+low_range,low_range,English,False,"scooter dying at 63 km, bike problem?",2
+low_range,low_range,English,False,"scooter dying at 65 km, bike problem?",2
+low_range,low_range,English,False,"scooter dying at 69 km, bike problem?",2
+low_range,low_range,English,False,"scooter dying at 72 km, bike problem?",2
+low_range,low_range,English,False,"scooter dying at 73 km, bike problem?",2
+low_range,low_range,English,False,"scooter dying at 77 km, bike problem?",2
+low_range,low_range,English,False,"scooter dying at 85 km, bike problem?",2
+low_range,low_range,English,False,"scooter dying at 86 km, bike problem?",2
+low_range,low_range,English,False,"scooter dying at -10 km, bike problem?",1
+low_range,low_range,English,False,"scooter dying at 105 km, bike problem?",1
+low_range,low_range,English,False,"scooter dying at 28 km, bike problem?",1
+low_range,low_range,English,False,"scooter dying at 29 km, bike problem?",1
+low_range,low_range,English,False,"scooter dying at 68 km, bike problem?",1
+low_range,low_range,English,False,"scooter dying at 71 km, bike problem?",1
+low_range,low_range,English,False,"scooter dying at 75 km, bike problem?",1
+low_range,low_range,English,False,"scooter dying at 83 km, bike problem?",1
+low_range,low_range,English,False,"scooter dying at 88 km, bike problem?",1
+low_range,low_range,English,False,"scooter dying at 93 km, bike problem?",1
+low_range,low_range,English,False,"scooter dying at 94 km, bike problem?",1
+no_battery_available,no_battery_available,Hinglish,False,reached station but sab batteries discharge the,2378
+no_battery_available,no_battery_available,English,False,"empty station again, this is the third time this week",2370
+no_battery_available,no_battery_available,English,False,"no battery available at the station, had to wait",2320
+no_battery_available,no_battery_available,Hinglish,False,station pe koi charged battery nahi mila,2289
+no_battery_available,no_battery_available,Hinglish,True,staion pe koi charged battry nahi mila,583
+no_battery_available,no_battery_available,Hinglish,True,reached staion but sab batteries discharge the,577
+no_battery_available,no_battery_available,English,True,"no battry available at the staion, had to wait",567
+no_battery_available,no_battery_available,English,True,"empty staion again, this is the third time this week",563
+other,vague_vehicle_weak,English,False,general issue with the vehicle performance,3274
+other,vague_vehicle_weak,Hinglish,False,bike problem lag raha hai overall,3153
+other,vague_vehicle_weak,Hinglish,False,scooter weak lag raha hai aajkal,3057
