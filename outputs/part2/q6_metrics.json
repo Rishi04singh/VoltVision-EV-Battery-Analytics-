@@ -1,0 +1,155 @@
+{
+  "mature_90d_riders": 11794,
+  "overall_ret_90d_pct": 76.78,
+  "top_drivers": [
+    {
+      "factor": "2+ Failed Swaps (Day 0\u201314)",
+      "n_affected": 2023,
+      "pct_affected": 17.2,
+      "ret90_with_factor_pct": 73.06,
+      "ret90_without_factor_pct": 77.56,
+      "delta_pp": -4.5
+    },
+    {
+      "factor": "1+ Queue Abandon (Day 0\u201314)",
+      "n_affected": 2262,
+      "pct_affected": 19.2,
+      "ret90_with_factor_pct": 74.49,
+      "ret90_without_factor_pct": 77.33,
+      "delta_pp": -2.84
+    },
+    {
+      "factor": "1+ Stockout (Day 0\u201314)",
+      "n_affected": 3728,
+      "pct_affected": 31.6,
+      "ret90_with_factor_pct": 75.75,
+      "ret90_without_factor_pct": 77.26,
+      "delta_pp": -1.51
+    },
+    {
+      "factor": "1+ Failed Swap (Day 0\u201314)",
+      "n_affected": 5720,
+      "pct_affected": 48.5,
+      "ret90_with_factor_pct": 76.33,
+      "ret90_without_factor_pct": 77.21,
+      "delta_pp": -0.89
+    },
+    {
+      "factor": "KYC Not Verified",
+      "n_affected": 421,
+      "pct_affected": 3.6,
+      "ret90_with_factor_pct": 77.91,
+      "ret90_without_factor_pct": 76.74,
+      "delta_pp": 1.17
+    }
+  ],
+  "dose_response": [
+    {
+      "early_fail_bucket": "0",
+      "riders": 6074,
+      "ret_30d_pct": 86.89,
+      "ret_60d_pct": 81.73,
+      "ret_90d_pct": 77.21
+    },
+    {
+      "early_fail_bucket": "1",
+      "riders": 3697,
+      "ret_30d_pct": 87.69,
+      "ret_60d_pct": 81.5,
+      "ret_90d_pct": 78.12
+    },
+    {
+      "early_fail_bucket": "2",
+      "riders": 1359,
+      "ret_30d_pct": 80.57,
+      "ret_60d_pct": 76.16,
+      "ret_90d_pct": 73.36
+    },
+    {
+      "early_fail_bucket": "3",
+      "riders": 453,
+      "ret_30d_pct": 78.59,
+      "ret_60d_pct": 77.26,
+      "ret_90d_pct": 72.63
+    },
+    {
+      "early_fail_bucket": "4+",
+      "riders": 211,
+      "ret_30d_pct": 75.36,
+      "ret_60d_pct": 71.56,
+      "ret_90d_pct": 72.04
+    }
+  ],
+  "by_city": [
+    {
+      "home_city_clean": "Jaipur",
+      "riders": 1475,
+      "ret_90d_pct": 76.34,
+      "avg_early_fail_pct": 6.92
+    },
+    {
+      "home_city_clean": "Pune",
+      "riders": 1697,
+      "ret_90d_pct": 76.43,
+      "avg_early_fail_pct": 4.87
+    },
+    {
+      "home_city_clean": "Hyderabad",
+      "riders": 2025,
+      "ret_90d_pct": 76.54,
+      "avg_early_fail_pct": 6.01
+    },
+    {
+      "home_city_clean": "Delhi NCR",
+      "riders": 2317,
+      "ret_90d_pct": 76.56,
+      "avg_early_fail_pct": 6.25
+    },
+    {
+      "home_city_clean": "Bengaluru",
+      "riders": 2603,
+      "ret_90d_pct": 77.14,
+      "avg_early_fail_pct": 4.57
+    },
+    {
+      "home_city_clean": "Mumbai",
+      "riders": 1677,
+      "ret_90d_pct": 77.58,
+      "avg_early_fail_pct": 4.78
+    }
+  ],
+  "by_plan_type": [
+    {
+      "plan_type": "partner_billed",
+      "riders": 7211,
+      "ret_90d_pct": 75.73,
+      "avg_early_fail_pct": 5.74
+    },
+    {
+      "plan_type": "pay_as_you_go",
+      "riders": 3196,
+      "ret_90d_pct": 78.32,
+      "avg_early_fail_pct": 5.25
+    },
+    {
+      "plan_type": "prepaid_pack",
+      "riders": 1387,
+      "ret_90d_pct": 78.73,
+      "avg_early_fail_pct": 4.97
+    }
+  ],
+  "by_vehicle_class": [
+    {
+      "vehicle_class": "3W",
+      "riders": 1691,
+      "ret_90d_pct": 72.92,
+      "avg_early_fail_pct": 9.84
+    },
+    {
+      "vehicle_class": "2W",
+      "riders": 10103,
+      "ret_90d_pct": 77.43,
+      "avg_early_fail_pct": 4.79
+    }
+  ]
+}

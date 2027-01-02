@@ -1,0 +1,9 @@
+factor,n_affected,pct_affected,ret90_with_factor_pct,ret90_without_factor_pct,delta_pp
+2+ Failed Swaps (Day 0–14),2023,17.2,73.06,77.56,-4.5
+1+ Queue Abandon (Day 0–14),2262,19.2,74.49,77.33,-2.84
+1+ Stockout (Day 0–14),3728,31.6,75.75,77.26,-1.51
+1+ Failed Swap (Day 0–14),5720,48.5,76.33,77.21,-0.89
+KYC Not Verified,421,3.6,77.91,76.74,1.17
+Support Ticket (Day 0–30),2791,23.7,78.0,76.41,1.59
+Independent (vs Fleet),4583,38.9,78.44,75.73,2.71
+Low-SoH Pack <70% (Day 0–14),0,0.0,,76.78,

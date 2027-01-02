@@ -1,0 +1,102 @@
+{
+  "top10_pct_stations_fail_share_pct": 24.14,
+  "top20_pct_stations_fail_share_pct": 41.82,
+  "peak_failure_hour": 21,
+  "peak_failure_hour_pct": 6.65,
+  "heat_alert_comparison": [
+    {
+      "heat_alert": false,
+      "attempts": 3623829,
+      "fail_pct": 5.514774565797668,
+      "stockout_pct": 3.1600276944635084,
+      "abandon_pct": 1.6244971824001628,
+      "avg_wait_sec": 242.94671409716076
+    },
+    {
+      "heat_alert": true,
+      "attempts": 190166,
+      "fail_pct": 14.930639546501478,
+      "stockout_pct": 9.585309676808683,
+      "abandon_pct": 4.614389533355069,
+      "avg_wait_sec": 242.97531630259877
+    }
+  ],
+  "charger_generation": [
+    {
+      "charger_generation": "Gen1",
+      "stations": 51,
+      "fail_pct": 7.23,
+      "avg_charge_min": 91.81,
+      "avg_tickets_per_10k": 125.97
+    },
+    {
+      "charger_generation": "Gen2",
+      "stations": 62,
+      "fail_pct": 4.85,
+      "avg_charge_min": 64.25,
+      "avg_tickets_per_10k": 103.33
+    },
+    {
+      "charger_generation": "Gen3",
+      "stations": 37,
+      "fail_pct": 4.84,
+      "avg_charge_min": 42.15,
+      "avg_tickets_per_10k": 126.64
+    }
+  ],
+  "expansion_wave": [
+    {
+      "expansion_wave": "Launch",
+      "stations": 90,
+      "fail_pct": 6.24,
+      "avg_attempts_per_stn": 34089.61,
+      "avg_tickets_per_10k": 111.73
+    },
+    {
+      "expansion_wave": "Wave1_2024H2",
+      "stations": 30,
+      "fail_pct": 4.88,
+      "avg_attempts_per_stn": 16698.13,
+      "avg_tickets_per_10k": 118.69
+    },
+    {
+      "expansion_wave": "Wave2_2025H1",
+      "stations": 30,
+      "fail_pct": 4.99,
+      "avg_attempts_per_stn": 8166.2,
+      "avg_tickets_per_10k": 130.0
+    }
+  ],
+  "cabinet_temp_charge_time": [
+    {
+      "cab_temp_bin": "\u226430\u00b0C",
+      "hours": 1055924,
+      "avg_charge_min": 73.53,
+      "avg_quarantined": 0.0
+    },
+    {
+      "cab_temp_bin": "30\u201335\u00b0C",
+      "hours": 142661,
+      "avg_charge_min": 72.37,
+      "avg_quarantined": 0.0
+    },
+    {
+      "cab_temp_bin": "35\u201340\u00b0C",
+      "hours": 95097,
+      "avg_charge_min": 69.77,
+      "avg_quarantined": 0.0
+    },
+    {
+      "cab_temp_bin": "40\u201345\u00b0C",
+      "hours": 73066,
+      "avg_charge_min": 79.41,
+      "avg_quarantined": 0.01
+    },
+    {
+      "cab_temp_bin": ">45\u00b0C",
+      "hours": 48577,
+      "avg_charge_min": 117.9,
+      "avg_quarantined": 0.01
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+plan_type,period,peak_hour_share_pct,avg_net_rev
+partner_billed,During Pilot,54.78335185342424,64.63177936849567
+partner_billed,Pre-Pilot,57.45429425727956,60.568478190936396
+pay_as_you_go,During Pilot,59.25506467114037,75.56502042803616
+pay_as_you_go,Pre-Pilot,61.826899565175786,64.56480369122166
+prepaid_pack,During Pilot,59.139552357749494,75.00212891914661
+prepaid_pack,Pre-Pilot,61.53318432292474,64.23705933122358
